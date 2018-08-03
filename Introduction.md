@@ -31,7 +31,8 @@ run the application by the command:
 
 To start the server and open it in the browser 
 
-> Note the default port is 4200 to run in the other port use --port port_number:
+> Note the default port is 4200 to run in the different port use --port port_number:
+
 `ng serve --open --port 4100`
 
 
