@@ -20,6 +20,7 @@ The Angular CLI installs the necessary npm packages, creates the project files, 
 
 Step 3: Run the application
 Go to the project directory and launch the server.
+
 `cd angular6Tutorials`
 run the application by the command:
 `ng serve --open`
