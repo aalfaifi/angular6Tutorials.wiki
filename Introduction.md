@@ -15,15 +15,24 @@ Step 2. Create a new project
 Open a terminal window.
 
 Generate a new project and default app by running the following command:
+
 `ng new angular6Tutorials`
+
 The Angular CLI installs the necessary npm packages, creates the project files, and populates the project with a simple default app. This can take some time.
 
 Step 3: Run the application
 Go to the project directory and launch the server.
 
 `cd angular6Tutorials`
+
 run the application by the command:
+
 `ng serve --open`
+
 To start the server and open it in the browser 
+
 > Note the default port is 4200 to run in the other port use --port port_number:
 `ng serve --open --port 4100`
+
+
+Congratulations your first application is working now
