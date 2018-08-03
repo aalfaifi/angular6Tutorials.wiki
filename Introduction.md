@@ -37,3 +37,5 @@ To start the server and open it in the browser
 
 
 Congratulations your first application is working now
+
+Now let us see the application components and structure 
