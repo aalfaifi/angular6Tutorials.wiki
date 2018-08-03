@@ -38,4 +38,4 @@ To start the server and open it in the browser
 
 Congratulations your first application is working now
 
-Now let us see the application components and structure in the next page
+Now let us see the application components and structure in the [next page](https://github.com/aalfaifi/angular6Tutorials/wiki/First-Application)
